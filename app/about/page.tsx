@@ -133,7 +133,7 @@ export default function Home() {
         </div>
       </section>
 
-      <h2 className="text-[32px] font-semibold text-center">
+   {/*    <h2 className="text-[32px] font-semibold text-center">
         {t("changeYourself")}
       </h2>
       <div className="relative flex justify-center items-center my-24 h-[400px]">
@@ -147,7 +147,7 @@ export default function Home() {
           <h3 className="text-base mb-2">{t("individualTraining")}</h3>
           <p className="text-sm">{t("programPersonalized")}</p>
         </div>
-      </div>
+      </div> */}
 
       <section className="flex flex-col gap-8">
         <div className="flex flex-wrap gap-6 justify-center items-stretch">

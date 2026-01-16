@@ -282,126 +282,271 @@ button:hover{
 
 .ma{
   margin: 0px auto;
+}.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
 }
 
-
-
-
-
-.advantage-card {
-  display: flex;
-  align-items: flex-start;
-  gap: 1rem;
-  background-color: #8B4513;
-  color: white;
-  padding: 1.5rem;
-  border-radius: 12px;
-  margin-bottom: 1rem;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+.title,
+.subtitle {
+  text-align: center;
+  margin-bottom: 30px;
 }
 
-.card-icon {
-  font-size: 1.5rem;
-  background: rgba(255, 255, 255, 0.2);
-  border-radius: 50%;
-  width: 50px;
-  height: 50px;
-  display: flex;
+.advantages {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
   align-items: center;
+  margin-bottom: 60px;
+}
+
+.advantages-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.advantages-list .card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.card.dark-brown {
+  background-color: #4a2c23;
+  color: #fff;
+  padding: 24px;
+  border-radius: 40px;
+}
+
+.card.gray-brown {
+  background-color: #6c7570;
+  color: #fff;
+  padding: 24px;
+  border-radius: 40px;
+  display: flex;
+  flex-direction: column;
   justify-content: center;
+  text-align: center;
 }
 
-
-.md\:grid-cols-2 {
-  grid-template-columns: repeat(2, 1fr);
+.two-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin: 80px 0;
 }
 
+.column-images {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
 
-img {
-  max-width: 100%;
-  height: auto;
+.column-images img {
+  width: 100%;
+  height: 320px;
   object-fit: cover;
+  border-radius: 40px;
 }
 
-.training-card {
-  background-color: #718096;
-  color: white;
-  padding: 3rem;
-  border-radius: 12px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  min-height: 300px;
+.comments {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 80px 0;
+}
+
+.comments .card.black {
+  background: #1e1e1e;
+  color: #fff;
+  padding: 20px;
+  border-radius: 40px;
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
-.training-card h3 {
-  font-size: 2rem;
-  color: white;
-  margin-bottom: 1rem;
+.icon {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
 }
 
-.training-card p {
-  font-size: 1.1rem;
-  line-height: 1.6;
-}
-
-.comment-card {
-  background-color: #2d3748;
-  color: white;
-  padding: 1.5rem;
+.main-image {
+  width: 100%;
+  height: 100%;
+  max-height: 500px;
+  object-fit: cover;
   border-radius: 40px;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  min-height: 200px;
 }
 
-.md\:grid-cols-3 {
-  grid-template-columns: repeat(3, 1fr);
+ 
+.circle-image {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 100px 0;
+  height: 400px;
 }
 
-
-.space-y-16 > * + * {
-  margin-top: 4rem;
+.circle-image::before {
+  content: "";
+  position: absolute;
+  width: 440px;
+  height: 420px;
+  background: #d6d6d6;
+  border-radius: 50%;
+  z-index: 0;
 }
 
-.space-y-4 > * + * {
-  margin-top: 1rem;
+.circle-image img {
+  width: 390px;
+  height: 390px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  z-index: 1;
 }
 
+.circle-text {
+  position: absolute;
+  text-align: center;
+  color: #fff;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  width: 40%;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 14px 20px;
+  border-radius: 20px;
+}
 
+.circle-text h3 {
+  font-size: 1.2rem;
+  margin: 0 0 8px 0;
+}
 
-@media (max-width: 768px) {
-  .md\:grid-cols-2,
-  .md\:grid-cols-3 {
+.circle-text p {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.bottom-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bottom-row {
+  display: flex;
+  gap: 20px;
+  align-items: stretch;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cardblacklast,
+.cardimg {
+  flex: 0 0 45%;
+  max-width: 45%;
+  min-height: 180px;
+  border-radius: 40px;
+}
+
+.cardblacklast {
+  background-color: #000;
+  color: #fff;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.cardimg {
+  object-fit: cover;
+  height: 100%;
+}
+
+ @media (max-width: 992px) {
+  .advantages {
     grid-template-columns: 1fr;
   }
-  
-  
-  .training-card {
-    padding: 2rem;
-    min-height: auto;
+
+  .advantages-list {
+    grid-template-columns: 1fr 1fr;
   }
-  
-  .training-card h3 {
-    font-size: 1.5rem;
+
+  .main-image {
+    margin: 20px auto 0 auto;
+    width: 100%;
+    max-height: 400px;
+  }
+
+  .two-cols {
+    grid-template-columns: 1fr;
+  }
+
+  .comments {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cardblacklast,
+  .cardimg {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .circle-text {
+    width: 70%;
+    font-size: 0.9rem;
   }
 }
 
 @media (max-width: 768px) {
-  .quote-card {
-    flex-direction: column;
-    height: auto;
+  .advantages-list {
+    grid-template-columns: 1fr;
   }
-  .quote-left{
-    height: 200px;
+
+  .main-image {
+    width: 100%;
+    margin: 20px 0 0 0;
+    max-height: 300px;
   }
-  .quote-right{
-    width: 550px;
-    border-radius: 30px;
-  }
-  .quote-right img {
-    border-radius: 30px;
-    height: 200px;
+
+  .comments {
+    grid-template-columns: 1fr;
   }
 }
 
+@media (max-width: 576px) {
+  .container {
+    padding: 10px;
+  }
+
+  .title {
+    font-size: 1.6rem;
+  }
+
+  .subtitle {
+    font-size: 1.2rem;
+  }
+
+  .circle-image {
+    height: 300px;
+  }
+
+  .circle-image img {
+    width: 240px;
+    height: 240px;
+  }
+
+  .circle-text {
+    width: 85%;
+    font-size: 0.8rem;
+  }
+}

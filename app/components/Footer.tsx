@@ -108,9 +108,10 @@ const Footer = () => {
       </div>
       <footer className={styles.footer}>
         <div className={styles.footerContent}>
-          <p className={styles.copyright}>
-            &copy; 2025 Energy Flow. {t("footer_rights")}
-          </p>
+      <p className={styles.copyright}>
+  &copy; {new Date().getFullYear()} Energy Flow. {t("footer_rights") || "All rights reserved."}
+</p>
+
           <div className={styles.footerLinks}>
             <Link href="#" passHref>
               <span className={styles.footerLink}>{t("footer_privacy")}</span>
